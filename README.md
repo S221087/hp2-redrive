@@ -1,4 +1,4 @@
-# HP2 Redrive
+# NFS HP2 Redrive
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
 A data-only mod for the PC recompilation **speed.exe (hp2recomp)**.
@@ -61,7 +61,7 @@ For a finished ISO instead (e.g. for a fresh install):
 ### 2. Sharper textures – same colours, more detail
 - **Road asphalt:** 256×256 from a real road scan (CC0, Poly Haven), matched to the original colour and brightness. The old 128 px asphalt turned to mush at today's resolutions.
 
-  ![Road asphalt before and after (Mediterranean Paradise): original texture, HP2 Redrive road scan](img/asphalt_before_after.png)
+  ![Road asphalt before and after (Mediterranean Paradise): original texture, NFS HP2 Redrive road scan](img/asphalt_before_after.png)
 - **Wooden bridges, ramps, paving, dirt paths:** the original texture enlarged 2× (Lanczos). These are the surfaces you see up close.
 - **Sky:** seams in the dome closed, cloud bands twice as wide and high, less banding.
 - **Distant mountains:** 2× upscaled. Colours original.
