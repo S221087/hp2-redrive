@@ -9,8 +9,7 @@ A data-only mod for the PC recompilation **speed.exe (hp2recomp)**.
 
 ## What it is
 - The original game with four longer sprint tracks and sharper textures.
-- Light, fog, shadows and colours are the developers' own, untouched.
-- The program (`SLES_507.31`) is untouched. Only game data changes.
+- Changes game data only, not the program.
 
 ## Install (recommended)
 You need speed.exe with the game installed from the **European disc** (SLES-50731).
