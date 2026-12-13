@@ -40,7 +40,7 @@ For a finished ISO instead (e.g. for a fresh install):
    powershell -ExecutionPolicy Bypass -File apply-patch.ps1 -Source "<original.iso>" -Target "HP2-Redrive-EU.iso"
    ```
    The script checks the original before patching and the result afterwards. The original is only read, never changed.
-3. Install `HP2-Redrive-EU.iso` with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `888AF5E9CE39C0EC1DCC9BD5005BC8F0`.
+3. Install `HP2-Redrive-EU.iso` with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `BF4D87AF1C0B89DFED17164BF30282D2`.
 
 ## What I changed
 
@@ -56,7 +56,7 @@ For a finished ISO instead (e.g. for a fresh install):
 
 - *Why:* the sprints are short cut-outs of a larger world. The missing roads already exist in the circuits of the same region, at the same position, so the joins have no seams.
 - Rebuilt to match: opponent lines, traffic, police (radar cars, roadblocks), barriers, menu and HUD maps, track lengths. Real shortcuts stay open.
-- Career target times follow the measured driving time (plus 5 s).
+- Career target times follow the measured driving time.
 
 ### 2. Sharper textures – same colours, more detail
 - **Road asphalt:** 256×256 from a real road scan (CC0, Poly Haven), matched to the original colour and brightness. The old 128 px asphalt turned to mush at today's resolutions.
