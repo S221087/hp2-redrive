@@ -1,5 +1,5 @@
 # HP2 Redrive
-**Need for Speed: Hot Pursuit 2 (EU) – longer tracks, sharper picture**
+**Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
 A data-only mod for the PC recompilation **speed.exe (hp2recomp)**.
 
@@ -13,34 +13,34 @@ A data-only mod for the PC recompilation **speed.exe (hp2recomp)**.
 - Changes game data only, not the program.
 
 ## Install (recommended)
-You need speed.exe with the game installed from the **European disc** (SLES-50731).
+You need speed.exe with the game installed from the **European disc** (SLES-50731) or the **US disc** (SLUS-20362). The game files on both discs are identical, so one installer fits both.
 
 1. Download **`HP2-Redrive-v1.0.zip`** (79 MB) from the **Releases** page.
 2. Unzip it **into your game folder** – the folder with `speed.exe` and `data`. Nothing is overwritten.
 3. Double-click **`HP2 Redrive - Install.bat`**. If Windows asks, choose *Run* (or *More info → Run anyway*).
 4. Start speed.exe. Done.
 
-The installer first checks that every file it changes is the untouched original from the European disc; if not, it changes nothing and says which file differs. It backs up the originals to `HP2-Redrive-backup`, writes the new files and checks each one. Settings and save games are not touched.
+The installer first checks that every file it changes is the untouched original from the disc; if not, it changes nothing and says which file differs. It backs up the originals to `HP2-Redrive-backup`, writes the new files and checks each one. Settings and save games are not touched.
 To remove the mod, double-click **`HP2 Redrive - Uninstall.bat`**. Full guide: `INSTALL.txt` in the ZIP.
 
 After reinstalling or repairing the game with speed.exe, run the installer again.
 
 ## Alternative: patched disc image
 For a finished ISO instead (e.g. for a fresh install):
-1. You need **Need for Speed - Hot Pursuit 2 (Europe) (En,Fr,De,Es,It,Sv).iso**
+1. You need the original disc image, European or US (both 3,121,184,768 bytes):
 
-   | | |
-   |---|---|
-   | Size | 3,121,184,768 bytes |
-   | MD5 | `B22226A880D981339A59B3FEE595A086` |
-   | SHA1 | `232176BD646196156D0621C99E0D29A5F0CD32EC` |
+   | Disc | Patch file | MD5 of the original | SHA1 of the original |
+   |---|---|---|---|
+   | Europe (SLES-50731) | `HP2-Redrive-EU.hp2patch` | `B22226A880D981339A59B3FEE595A086` | `232176BD646196156D0621C99E0D29A5F0CD32EC` |
+   | US (SLUS-20362) | `HP2-Redrive-US.hp2patch` | `46D29850B0BE374D7CD28A7CE71B6F73` | `6A9335758F8FAA1BD9E910EB4DB40B5AA279E968` |
 
-2. Download `HP2-Redrive-EU.hp2patch` (262 MB) and `apply-patch.ps1` from the **Releases** page into one folder and run in PowerShell:
+2. Download the patch file for your disc (262 MB) and `apply-patch.ps1` from the **Releases** page into one folder and run in PowerShell:
    ```powershell
    powershell -ExecutionPolicy Bypass -File apply-patch.ps1 -Source "<original.iso>" -Target "HP2-Redrive-EU.iso"
    ```
+   For the US disc add `-Patch HP2-Redrive-US.hp2patch` and name the target `HP2-Redrive-US.iso`.
    The script checks the original before patching and the result afterwards. The original is only read, never changed.
-3. Install `HP2-Redrive-EU.iso` with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `BF4D87AF1C0B89DFED17164BF30282D2`.
+3. Install the new ISO with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `BF4D87AF1C0B89DFED17164BF30282D2` (US: `44118C7980F62D62EE6055A1BF783FE1`).
 
 ## What I changed
 
