@@ -52,7 +52,7 @@ For a finished ISO instead (e.g. for a fresh install):
 | Tropical Circuit | 13.2 → **13.7 mi** (21.3 → 22.0 km) |
 | Mediterranean Paradise | 9.4 → **9.5 mi** (15.2 → 15.3 km; start 130 m back, finish behind the jump bridge) |
 
-![Track select: Tropical Circuit, 22.0 km (13.7 mi), with the new map (German menu)](img/track_select_tropical_circuit.jpg)
+![Track select: Tropical Circuit, 22.0 km (13.7 mi), with the new map](img/track_select_tropical_circuit.jpg)
 
 - *Why:* the sprints are short cut-outs of a larger world. The missing roads already exist in the circuits of the same region, at the same position, so the joins have no seams.
 - Rebuilt to match: opponent lines, traffic, police (radar cars, roadblocks), barriers, menu and HUD maps, track lengths. Real shortcuts stay open.
