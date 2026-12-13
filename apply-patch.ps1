@@ -1,4 +1,5 @@
-﻿# Applies HP2-Redrive-EU.hp2patch to the original European image of Need for Speed: Hot Pursuit 2.
+# Applies HP2-Redrive-EU.hp2patch to the original European image of Need for Speed: Hot Pursuit 2
+# (US image: -Patch HP2-Redrive-US.hp2patch).
 # Usage: powershell -ExecutionPolicy Bypass -File apply-patch.ps1 -Source "<original.iso>" -Target "HP2-Redrive-EU.iso" [-Patch HP2-Redrive-EU.hp2patch]
 # The original is only read. Its length and SHA1 are checked first, the SHA1 of the result afterwards.
 # Patch format: "HP2PATCH1", length + SHA1 of the original, length + SHA1 of the result, then gzip: blocks of (int64 position, int32 length, data), end = -1.
