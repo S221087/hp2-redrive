@@ -9,6 +9,7 @@ A data-only mod for the PC recompilation **speed.exe (hp2recomp)**.
 
 ## What it is
 - The original game with four longer sprint tracks and sharper textures.
+- No texture pack folder needed: everything is inside the game data and fits the game's 32 MB of memory. That is why only the most important textures are changed.
 - Changes game data only, not the program.
 
 ## Install (recommended)
