@@ -52,12 +52,16 @@ For a finished ISO instead (e.g. for a fresh install):
 | Tropical Circuit | 21.3 → **22.0 km** |
 | Mediterranean Paradise | 15.2 → **15.3 km** (start 130 m back, finish behind the jump bridge) |
 
+![Track select: Rocky Canyons II, 15.0 km, with the new map (German menu)](img/track_select_rocky_canyons.jpg)
+
 - *Why:* the sprints are short cut-outs of a larger world. The missing roads already exist in the circuits of the same region, at the same position, so the joins have no seams.
 - Rebuilt to match: opponent lines, traffic, police (radar cars, roadblocks), barriers, menu and HUD maps, track lengths. Real shortcuts stay open.
 - Career target times follow the measured driving time (plus 5 s).
 
 ### 2. Sharper textures – same colours, more detail
 - **Road asphalt:** 256×256 from a real road scan (CC0, Poly Haven), matched to the original colour and brightness. The old 128 px asphalt turned to mush at today's resolutions.
+
+  ![Road asphalt before and after: original 128 px texture, HP2 Redrive 256 px road scan](img/asphalt_before_after.png)
 - **Wooden bridges, ramps, paving, dirt paths:** the original texture enlarged 2× (Lanczos). These are the surfaces you see up close.
 - **Sky:** seams in the dome closed, cloud bands twice as wide and high, less banding.
 - **Distant mountains:** 2× upscaled. Colours original.
