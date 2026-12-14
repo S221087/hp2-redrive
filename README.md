@@ -48,9 +48,11 @@ For a finished ISO instead (e.g. for a fresh install):
 | Track | Length |
 |---|---|
 | Rocky Canyons | 5.3 → **9.3 mi** (8.5 → 15.0 km) |
-| Autumn Crossing | 11.0 → **12.6 mi** (17.7 → 20.3 km) |
-| Tropical Circuit | 13.2 → **13.7 mi** (21.3 → 22.0 km) |
-| Mediterranean Paradise | 9.4 → **9.5 mi** (15.2 → 15.3 km; start 130 m back, finish behind the jump bridge) |
+| Autumn Crossing | 9.5 → **12.6 mi** (15.3 → 20.3 km) |
+| Tropical Circuit | 9.4 → **13.7 mi** (15.2 → 22.0 km) |
+| Mediterranean Paradise | 9.2 → **9.5 mi** (14.8 → 15.3 km; start 130 m back, finish behind the jump bridge) |
+
+Lengths are measured from start line to finish line. The original menu shows higher figures for some tracks (Tropical Circuit: 13.2 mi) than the road actually has.
 
 ![Track select: Tropical Circuit, 13.7 mi, with the new map](img/track_select_tropical_circuit.jpg)
 
