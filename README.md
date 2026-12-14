@@ -64,7 +64,9 @@ Lengths are measured from start line to finish line. The original menu shows hig
 - **Road asphalt:** made from a real road scan (CC0, Poly Haven and ambientCG) with 256 colours instead of 16, matched to the original colour and brightness. The texture size stays at 256×256, so it keeps the look of the game.
 
   ![Road asphalt before and after (Mediterranean Paradise): original texture, NFS HP2 Redrive road scan](img/asphalt_before_after.png)
-- **Wooden bridges, ramps, paving, dirt paths:** the original texture enlarged 2× (Lanczos). These are the surfaces you see up close.
+- **Wooden bridges, ramps, paving, dirt paths:** the original texture enlarged 2× (Lanczos). These are the surfaces you see up close; a little sharper, they match the new asphalt and everything looks all of a piece.
+
+  ![Dirt path before and after (Autumn Crossing): original texture, enlarged 2×](img/dirt_path_before_after.png)
 - **Sky:** seams in the dome closed, cloud bands twice as wide and high, less banding.
 - **Distant mountains:** 2× upscaled. Colours original.
 
