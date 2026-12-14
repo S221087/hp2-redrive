@@ -61,7 +61,7 @@ Lengths are measured from start line to finish line. The original menu shows hig
 - Career target times follow the measured driving time.
 
 ### 2. Sharper textures – same colours, more detail
-- **Road asphalt:** 256×256 from a real road scan (CC0, Poly Haven), matched to the original colour and brightness. The old 128 px asphalt turned to mush at today's resolutions.
+- **Road asphalt:** made from a real road scan (CC0, Poly Haven and ambientCG) with 256 colours instead of 16, matched to the original colour and brightness. The texture size stays at 256×256, so it keeps the look of the game.
 
   ![Road asphalt before and after (Mediterranean Paradise): original texture, NFS HP2 Redrive road scan](img/asphalt_before_after.png)
 - **Wooden bridges, ramps, paving, dirt paths:** the original texture enlarged 2× (Lanczos). These are the surfaces you see up close.
