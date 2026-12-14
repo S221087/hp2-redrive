@@ -40,7 +40,7 @@ For a finished ISO instead (e.g. for a fresh install):
    ```
    For the US disc add `-Patch HP2-Redrive-US.hp2patch` and name the target `HP2-Redrive-US.iso`.
    The script checks the original before patching and the result afterwards. The original is only read, never changed.
-3. Install the new ISO with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `BF4D87AF1C0B89DFED17164BF30282D2` (US: `44118C7980F62D62EE6055A1BF783FE1`).
+3. Install the new ISO with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `9F6350F9354DF7370C47D0AAC7B12203` (US: `68100C3183C2E442963C134C1B1A8395`).
 
 ## What I changed
 
