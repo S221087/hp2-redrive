@@ -80,7 +80,7 @@ Lengths are measured from start line to finish line. The original menu shows hig
 - **Wooden bridges, ramps, paving, dirt paths:** the original texture enlarged 2× (Lanczos). These are the surfaces you see up close; a little sharper, they match the new asphalt and everything looks all of a piece.
 
   ![Dirt path before and after (Autumn Crossing): original texture, enlarged 2×](img/dirt_path_before_after.png)
-- **Sky:** seams in the dome closed, cloud bands twice as wide and high, less banding.
+- **Sky:** Cloud bands twice as wide and high, less banding.
 - **Distant mountains:** 2× upscaled. Colours original.
 
 ### 3. Small things
