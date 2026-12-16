@@ -89,6 +89,10 @@ Lengths are measured from start line to finish line. The original menu shows hig
 ## Patch format
 `HP2PATCH1` header, length + SHA1 of the original, length + SHA1 of the result, then gzip-compressed blocks (`int64` position, `int32` length, data), terminated by `-1`. `apply-patch.ps1` is the complete reader (plain PowerShell 5.1, no extra tools).
 
-## ☕ Support my work
+## 🏎️ Running low on fuel
 
-NFS HP2 Redrive is free. If you enjoy the longer tracks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/saryx22). Thanks for playing!
+Longer roads, sharper textures and countless hours in the garage. If you enjoyed the ride, feel free to help keep the engine running.
+
+[☕ Refuel the developer](https://ko-fi.com/saryx22)
+
+*Fuel tank refilled. Pursuit continues.*
