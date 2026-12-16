@@ -1,0 +1,11 @@
+# Generated test data stays local
+/Redrive-Stress-*/
+/data/
+*.tex
+*.BUN
+*.iso
+*.hp2pack
+*.hp2patch
+*.exe
+**/saves/
+speed*.log

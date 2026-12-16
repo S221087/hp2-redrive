@@ -1,3 +1,16 @@
+# Redrive · Upscaled texture stress test
+
+**Developer test for the PC port.** This branch builds separate game data from an installed copy of Redrive v1.0. It keeps the original installation intact.
+
+[Download test builder](https://github.com/Saryx22/NFS-HP2-Redrive/archive/refs/heads/upscaled-textures.zip) · [Build and test instructions](TESTING.md) · [Stable Redrive v1.0](https://github.com/Saryx22/NFS-HP2-Redrive/releases/tag/v1.0)
+
+- **Full** doubles both dimensions of every texture changed in Redrive, including 48 backdrops that grow to 2048 pixels wide.
+- **Limit1024** keeps those 48 at their previous size. Try both on Autumn Crossing I and compare the logs against v1.0.
+
+The compatibility and memory figures below describe the **v1.0 baseline**. The stress profiles deliberately require more memory and still need in-game testing.
+
+---
+
 # NFS HP2 Redrive
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
