@@ -94,5 +94,3 @@ Lengths are measured from start line to finish line. The original menu shows hig
 Longer roads, sharper textures and countless hours in the garage. If you enjoyed the ride, feel free to help keep the engine running.
 
 [☕ Refuel the developer](https://ko-fi.com/saryx22)
-
-*Fuel tank refilled. Pursuit continues.*
