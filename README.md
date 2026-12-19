@@ -1,7 +1,7 @@
 # NFS HP2 Redrive
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
-A data-only mod for the PC recompilation **speed.exe (hp2recomp)**.
+A data-only mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **speed.exe (hp2recomp)**.
 
 > **Works only with speed.exe.** Not for a real PS2 or PCSX2: the extended tracks need more memory than the original console has.
 >
